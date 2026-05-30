@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>أكاديمية تعلم ببساطة</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.7;
+}
+
+/* الهيدر */
+
+header{
+    background:linear-gradient(135deg,#0066ff,#00bfff);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* العناوين */
+
+section h2{
+    text-align:center;
+    margin:50px 0 30px;
+    font-size:35px;
+    color:#0066ff;
+}
+
+/* الكورسات */
+
+.courses{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding-bottom:40px;
+}
+
+/* الكارد */
+
+article{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+article::before{
+    content:"";
+    position:absolute;
+    top:0;
+    right:0;
+    width:100%;
+    height:6px;
+    background:linear-gradient(to left,#0066ff,#00cfff);
+}
+
+article:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+article h3{
+    color:#0066ff;
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+article p{
+    margin-bottom:10px;
+    font-size:17px;
+}
+
+/* زر */
+
+article a{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    background:#0066ff;
+    color:white;
+    padding:12px 22px;
+    border-radius:12px;
+    transition:0.3s;
+    font-size:16px;
+}
+
+article a:hover{
+    background:#004ecc;
+    transform:scale(1.05);
+}
+
+/* التواصل */
+
+.contact{
+    background:#1e293b;
+    padding:50px 20px;
+    text-align:center;
+    margin-top:40px;
+}
+
+.contact h2{
+    color:white;
+    margin-bottom:25px;
+}
+
+.contact a{
+    display:inline-block;
+    text-decoration:none;
+    background:#0066ff;
+    color:white;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    background:#00bfff;
+    transform:translateY(-5px);
+}
+
+/* الفوتر */
+
+footer{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    font-size:15px;
+}
+
+/* الجوال */
+
+@media(max-width:768px){
+
+    header{
+        padding:40px 15px;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+
+    header p{
+        font-size:15px;
+    }
+
+    section h2{
+        font-size:28px;
+    }
+
+    article{
+        padding:20px;
+    }
+
+    article h3{
+        font-size:22px;
+    }
+
+    article p{
+        font-size:15px;
+    }
+
+    article a{
+        width:100%;
+        text-align:center;
+    }
+
+    .contact a{
+        width:90%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>أكاديمية تعلم ببساطة</h1>
+    <p>تعلم البرمجة والتقنية من الصفر حتى الاحتراف</p>
+</header>
+
+<section>
+
+    <h2>الكورسات المتوفرة</h2>
+
+    <div class="courses" id="coursesContainer">
+
+        <article>
+            <h3>دورة Java من الصفر</h3>
+            <p>تعلم لغة Java من البداية حتى الاحتراف، وفهم البرمجة الكائنية OOP وإنشاء البرامج والتطبيقات.</p>
+            <p>عدد الدروس : 25</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        </article>
+
+        <article>
+            <h3>دورة HTML من الصفر</h3>
+            <p>تعلم إنشاء صفحات الويب وبناء الهيكل الأساسي للمواقع.</p>
+            <p>عدد الدروس : 12</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        </article>
+
+        <article>
+            <h3>دورة CSS من الصفر</h3>
+            <p>تعلم تصميم صفحات الويب وإضافة الألوان والحركات والتنسيقات الحديثة.</p>
+            <p>عدد الدروس : 15</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        </article>
+
+        <article>
+            <h3>دورة JavaScript من الصفر</h3>
+            <p>تعلم برمجة صفحات الويب وإضافة التفاعل والذكاء للموقع.</p>
+            <p>عدد الدروس : 20</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        </article>
+
+        <article>
+            <h3>دورة Python من الصفر</h3>
+            <p>تعلم لغة Python واستخدامها في تحليل البيانات والذكاء الاصطناعي.</p>
+            <p>عدد الدروس : 18</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        </article>
+
+        <article>
+            <h3>دورة Java Swing من الصفر</h3>
+            <p>تعلم إنشاء واجهات المستخدم الرسومية باستخدام Java Swing.</p>
+            <p>عدد الدروس : 14</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>تواصل معنا</h2>
+    <a href="mailto:amrabdullahalameri@gmail.com">البريد الإلكتروني</a>
+    <a href="https://wa.me/967739605503">واتساب</a>
+</section>
+
+<footer>
+    جميع الحقوق محفوظة © 2026
+</footer>
+
+<script>
+window.onload = function () {
+    alert("مرحباً بك في أكاديمية تعلم ببساطة");
+    renderAdminCourses();
+    attachCourseEvents();
+};
+
+// دالة لجلب وعرض الكورسات المضافة من لوحة المدير
+function renderAdminCourses() {
+    const adminCourses = JSON.parse(localStorage.getItem('courses')) || [];
+    const container = document.getElementById('coursesContainer');
+    
+    adminCourses.forEach(course => {
+        const article = document.createElement('article');
+        article.innerHTML = `
+            <h3>${course.title}</h3>
+            <p>${course.desc}</p>
+            <p>عدد الدروس : ${course.lessons}</p>
+            <a href="#" class="course-btn">ابدأ التعلم</a>
+        `;
+        container.appendChild(article);
+    });
+}
+
+// دالة لتفعيل أحداث الضغط على أزرار الكورسات وطباعة البيانات المكتملة للمدير والملتحق
+function attachCourseEvents() {
+    let container = document.getElementById('coursesContainer');
+    
+    container.addEventListener('click', function(event) {
+        if(event.target.classList.contains('course-btn')) {
+            event.preventDefault();
+            
+            // جلب اسم الكورس المختار
+            let courseName = event.target.parentElement.querySelector("h3").innerText;
+            
+            // جلب بيانات الطالب المخزنة مؤقتاً من صفحة التسجيل
+            let studentData = JSON.parse(localStorage.getItem('currentStudent'));
+            
+            if(studentData) {
+                // دمج اسم الدورة مع بيانات الطالب
+                studentData.id = Date.now();
+                studentData.username = studentData.username + " (" + courseName + ")"; 
+                
+                // حفظ البيانات بشكل نهائي للمدير في جدول التقديمات
+                let registrations = JSON.parse(localStorage.getItem('registrations')) || [];
+                registrations.push(studentData);
+                localStorage.setItem('registrations', JSON.stringify(registrations));
+                
+                // طباعة التقرير النهائي للمستخدم في التنبيه
+                alert(
+                    "🎉 تم التسجيل في الدورة بنجاح! 🎉\n\n" +
+                    "📝 البيانات المسجلة:\n" +
+                    "▪️ الاسم: " + studentData.username.replace(" (" + courseName + ")", "") + "\n" +
+                    "▪️ المدينة / المديرية: " + studentData.city + "\n" +
+                    "▪️ رقم الهاتف: " + studentData.phone + "\n" +
+                    "▪️ الرقم الجامعي (الهوية): " + studentData.numberId + "\n" +
+                    "▪️ الجامعة: " + studentData.university + "\n" +
+                    "▪️ الدورة التدريبية: " + courseName
+                );
+            } else {
+                alert("تم اختيار " + courseName + "\n(ملاحظة: لم يتم العثور على بيانات مسبقة للطالب)");
+            }
+        }
+    });
+}
+</script>
+</body>
+</html>
